@@ -71,6 +71,7 @@ jobs:
           push: true
           tags: sundowndev/phoneinfoga:latest,sundowndev/phoneinfoga:v2,sundowndev/phoneinfoga:stable,sundowndev/phoneinfoga:${{ github.ref_name }}
           platforms: linux/amd64 # ,linux/arm/v7,linux/arm64 - TODO(sundowndev): enable arm support back
+   
   publish-docs:
     runs-on: ubuntu-latest
     steps:
@@ -78,7 +79,7 @@ jobs:
       - name: Set up Python 3.8
         uses: actions/setup-python@v4.7.0
         with:
-          python-version: 3.8
+          python-version: "3.8"
 
       - name: Install dependencies
         run: |
